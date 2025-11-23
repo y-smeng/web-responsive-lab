@@ -1,0 +1,69 @@
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .header{
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            justify-content: space-between;
+            padding: 1rem;
+            background-color: black;
+            color: white;
+            
+        }
+        a{
+            text-decoration: none;
+            color: white;
+        }
+        .nav{
+            display: flex;
+            align-items: center;
+            color: white;   
+            gap: 30px;
+        }
+        @media(max-width: 768px){
+            .nav{
+                display: none;
+                flex-direction: column;
+                padding: 1rem;
+            }
+            .hamburger{
+                display: block;
+            }
+        }
+        @media(min-width: 769px){
+            .nav{
+                display: flex ;
+                justify-content: center;
+                align-items: center;
+                padding: 1rem;
+            }
+            .hamburger{
+                display:none;
+            }  
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div>
+            <p>Logo</p>
+        </div>
+        <div class="a">
+            <div class="nav" id="navList">
+                <a href="">Home</a>
+                <a href="">About</a>
+                <a href="">Services</a>
+                <a href="">Contact</a>
+            </div>
+            <div class="hamburger">
+                ☰ 
+            </div>
+        </div>
+    </header>
+</body>
+</html>

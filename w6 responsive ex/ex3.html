@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive Layout</title>
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+  }
+
+  .header, .footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+    color: white;
+    padding: 1rem;
+  }
+
+  .main-container {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .mc, .sb {
+    padding: 1rem;
+    text-align: center;
+  }
+
+  .mc {
+    background-color: lightgrey;
+  }
+
+  .sb {
+    background-color: gray;
+  }
+
+  /* Medium screens: 600px - 899px */
+  @media (min-width: 600px) and (max-width: 899px) {
+    .main-container {
+      flex-direction: row;
+      gap: 1rem;
+    }
+
+    .mc, .sb {
+      flex: 1;
+    }
+
+    .header, .footer {
+      padding: 1.5rem;
+      font-size: 1.1rem;
+    }
+  }
+
+  /* Large screens: 900px and above */
+  @media (min-width: 900px) {
+    .main-container {
+      flex-direction: row;
+      gap: 2rem;
+    }
+
+    .mc {
+      flex: 3;
+    }
+
+    .sb {
+      flex: 1;
+    }
+
+    .header, .footer {
+      padding: 2rem;
+      font-size: 1.3rem;
+    }
+  }
+</style>
+</head>
+<body>
+
+  <header class="header">
+    <p>Responsive Header</p>
+  </header>
+
+  <div class="main-container">
+    <div class="mc">Main Content</div>
+    <div class="sb">Sidebar</div>
+  </div>
+
+  <footer class="footer">
+    <p>Footer</p>
+  </footer>
+
+</body>
+</html>
